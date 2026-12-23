@@ -1,10 +1,10 @@
 {
-  "as_of": "2026-12-23T19:19:53Z",
+  "as_of": "2026-12-23T19:21:33Z",
   "US Indices": [
     {
       "name": "S&P 500",
       "symbol": "^GSPC",
-      "current": 7356.77,
+      "current": 7356.8,
       "changes": {
         "1D": null,
         "1W": 2.23,
@@ -39,28 +39,28 @@
     {
       "name": "Nasdaq 100",
       "symbol": "QQQ",
-      "current": 674.48,
+      "current": 674.37,
       "changes": {
         "1D": null,
-        "1W": 1.24,
-        "1M": 3.78,
-        "6M": -5.23,
-        "1Y": 8.98
+        "1W": 1.22,
+        "1M": 3.77,
+        "6M": -5.24,
+        "1Y": 8.96
       },
       "tech": {
-        "sma20": 651.97,
-        "sma50": 674.11,
+        "sma20": 651.96,
+        "sma50": 674.1,
         "sma200": 685.91,
-        "vs_sma20": 3.5,
-        "vs_sma50": 0.1,
+        "vs_sma20": 3.4,
+        "vs_sma50": 0.0,
         "vs_sma200": -1.7,
         "rsi": 55.2,
-        "macd": -1.45,
+        "macd": -1.46,
         "macd_signal": -7.3,
-        "macd_hist": 5.85,
-        "bb_upper": 685.03,
-        "bb_lower": 618.91,
-        "bb_pct_b": 84.0,
+        "macd_hist": 5.84,
+        "bb_upper": 685.01,
+        "bb_lower": 618.92,
+        "bb_pct_b": 83.9,
         "atr": 16.71,
         "atr_pct": 2.48,
         "hi52": 758.34,
@@ -74,7 +74,7 @@
     {
       "name": "Dow Jones",
       "symbol": "^DJI",
-      "current": 50011.48,
+      "current": 50011.73,
       "changes": {
         "1D": null,
         "1W": 2.12,
@@ -83,18 +83,18 @@
         "1Y": 3.24
       },
       "tech": {
-        "sma20": 49921.84,
-        "sma50": 51014.61,
+        "sma20": 49921.86,
+        "sma50": 51014.62,
         "sma200": 50851.51,
         "vs_sma20": 0.2,
         "vs_sma50": -2.0,
         "vs_sma200": -1.7,
         "rsi": 49.8,
-        "macd": -496.45,
-        "macd_signal": -567.12,
-        "macd_hist": 70.67,
-        "bb_upper": 52003.14,
-        "bb_lower": 47840.55,
+        "macd": -496.43,
+        "macd_signal": -567.11,
+        "macd_hist": 70.69,
+        "bb_upper": 52003.15,
+        "bb_lower": 47840.56,
         "bb_pct_b": 52.2,
         "atr": 739.04,
         "atr_pct": 1.48,
@@ -109,34 +109,34 @@
     {
       "name": "VIX",
       "symbol": "^VIX",
-      "current": 15.82,
+      "current": 15.84,
       "changes": {
         "1D": null,
-        "1W": -22.37,
-        "1M": -40.57,
-        "6M": -18.83,
-        "1Y": 13.0
+        "1W": -22.28,
+        "1M": -40.5,
+        "6M": -18.73,
+        "1Y": 13.14
       },
       "tech": {
-        "sma20": 21.91,
+        "sma20": 21.92,
         "sma50": 21.39,
         "sma200": 18.74,
-        "vs_sma20": -27.8,
-        "vs_sma50": -26.0,
-        "vs_sma200": -15.6,
-        "rsi": 39.8,
-        "macd": -0.97,
+        "vs_sma20": -27.7,
+        "vs_sma50": -25.9,
+        "vs_sma200": -15.5,
+        "rsi": 39.9,
+        "macd": -0.96,
         "macd_signal": -0.04,
-        "macd_hist": -0.93,
+        "macd_hist": -0.92,
         "bb_upper": 28.7,
         "bb_lower": 15.13,
-        "bb_pct_b": 5.1,
+        "bb_pct_b": 5.2,
         "atr": 3.73,
-        "atr_pct": 23.58,
+        "atr_pct": 23.55,
         "hi52": 35.89,
         "lo52": 13.47,
         "pct_from_hi": -55.9,
-        "pct_from_lo": 17.4,
+        "pct_from_lo": 17.6,
         "trend": "Strong Downtrend",
         "ma_score": 0
       }
@@ -144,11 +144,11 @@
     {
       "name": "Russell 2000",
       "symbol": "IWM",
-      "current": 266.36,
+      "current": 266.38,
       "changes": {
         "1D": null,
         "1W": 0.55,
-        "1M": 0.64,
+        "1M": 0.65,
         "6M": -9.2,
         "1Y": 6.82
       },
@@ -428,13 +428,13 @@
     {
       "name": "WTI Crude Oil",
       "symbol": "CL=F",
-      "current": 80.87,
+      "current": 80.88,
       "changes": {
-        "1D": -4.11,
-        "1W": -0.47,
-        "1M": 0.87,
-        "6M": 10.46,
-        "1Y": 38.52
+        "1D": -4.1,
+        "1W": -0.43,
+        "1M": 0.89,
+        "6M": 10.48,
+        "1Y": 38.54
       },
       "tech": {
         "sma20": 81.85,
@@ -449,13 +449,13 @@
         "macd_hist": 0.62,
         "bb_upper": 87.4,
         "bb_lower": 76.29,
-        "bb_pct_b": 41.2,
+        "bb_pct_b": 41.3,
         "atr": 3.25,
         "atr_pct": 4.02,
         "hi52": 112.95,
         "lo52": 55.99,
         "pct_from_hi": -28.4,
-        "pct_from_lo": 44.4,
+        "pct_from_lo": 44.5,
         "trend": "Downtrend",
         "ma_score": 0
       }
@@ -502,7 +502,7 @@
       "changes": {
         "1D": 0.43,
         "1W": -1.5,
-        "1M": -0.79,
+        "1M": -0.78,
         "6M": -12.69,
         "1Y": -19.6
       },
@@ -570,11 +570,11 @@
       "symbol": "HG=F",
       "current": 5.47,
       "changes": {
-        "1D": 1.6,
-        "1W": 1.7,
-        "1M": -2.71,
-        "6M": -10.85,
-        "1Y": -0.03
+        "1D": 1.59,
+        "1W": 1.69,
+        "1M": -2.72,
+        "6M": -10.86,
+        "1Y": -0.04
       },
       "tech": {
         "sma20": 5.44,
@@ -589,7 +589,7 @@
         "macd_hist": 0.04,
         "bb_upper": 5.67,
         "bb_lower": 5.21,
-        "bb_pct_b": 57.7,
+        "bb_pct_b": 57.6,
         "atr": 0.11,
         "atr_pct": 2.01,
         "hi52": 6.8,
@@ -605,11 +605,11 @@
       "symbol": "NG=F",
       "current": 3.16,
       "changes": {
-        "1D": -11.68,
-        "1W": -11.48,
-        "1M": -0.72,
-        "6M": 0.44,
-        "1Y": -28.29
+        "1D": -11.65,
+        "1W": -11.45,
+        "1M": -0.69,
+        "6M": 0.48,
+        "1Y": -28.27
       },
       "tech": {
         "sma20": 3.61,
@@ -618,19 +618,19 @@
         "vs_sma20": -12.4,
         "vs_sma50": -3.6,
         "vs_sma200": 4.7,
-        "rsi": 39.4,
+        "rsi": 39.5,
         "macd": 0.06,
         "macd_signal": 0.13,
         "macd_hist": -0.07,
         "bb_upper": 4.05,
         "bb_lower": 3.17,
-        "bb_pct_b": -1.5,
+        "bb_pct_b": -1.4,
         "atr": 0.22,
         "atr_pct": 6.96,
         "hi52": 7.46,
         "lo52": 2.52,
         "pct_from_hi": -57.6,
-        "pct_from_lo": 25.4,
+        "pct_from_lo": 25.5,
         "trend": "Downtrend",
         "ma_score": 1
       }
@@ -745,13 +745,13 @@
     {
       "name": "TLT (Long Bond)",
       "symbol": "TLT",
-      "current": 79.75,
+      "current": 79.77,
       "changes": {
         "1D": null,
-        "1W": -0.62,
-        "1M": -1.58,
-        "6M": -4.87,
-        "1Y": -4.51
+        "1W": -0.61,
+        "1M": -1.57,
+        "6M": -4.86,
+        "1Y": -4.5
       },
       "tech": {
         "sma20": 80.6,
@@ -760,13 +760,13 @@
         "vs_sma20": -1.0,
         "vs_sma50": -0.5,
         "vs_sma200": -2.1,
-        "rsi": 43.9,
+        "rsi": 44.0,
         "macd": 0.09,
         "macd_signal": 0.23,
         "macd_hist": -0.14,
         "bb_upper": 82.15,
         "bb_lower": 79.06,
-        "bb_pct_b": 22.5,
+        "bb_pct_b": 22.9,
         "atr": 0.71,
         "atr_pct": 0.89,
         "hi52": 87.02,
@@ -782,13 +782,13 @@
     {
       "name": "XLE (Energy)",
       "symbol": "XLE",
-      "current": 61.68,
+      "current": 61.67,
       "changes": {
         "1D": null,
-        "1W": 5.8,
-        "1M": 3.71,
-        "6M": 14.69,
-        "1Y": 42.3
+        "1W": 5.79,
+        "1M": 3.7,
+        "6M": 14.68,
+        "1Y": 42.29
       },
       "tech": {
         "sma20": 60.62,
@@ -797,7 +797,7 @@
         "vs_sma20": 1.7,
         "vs_sma50": -2.5,
         "vs_sma200": 3.6,
-        "rsi": 53.2,
+        "rsi": 53.1,
         "macd": -0.89,
         "macd_signal": -1.05,
         "macd_hist": 0.17,
@@ -820,10 +820,10 @@
       "current": 55.47,
       "changes": {
         "1D": null,
-        "1W": 2.65,
-        "1M": 0.06,
-        "6M": 3.72,
-        "1Y": 1.69
+        "1W": 2.66,
+        "1M": 0.07,
+        "6M": 3.73,
+        "1Y": 1.7
       },
       "tech": {
         "sma20": 55.34,
@@ -832,13 +832,13 @@
         "vs_sma20": 0.2,
         "vs_sma50": -0.9,
         "vs_sma200": 2.8,
-        "rsi": 51.1,
+        "rsi": 51.2,
         "macd": -0.52,
         "macd_signal": -0.53,
         "macd_hist": 0.01,
         "bb_upper": 57.97,
         "bb_lower": 52.72,
-        "bb_pct_b": 52.4,
+        "bb_pct_b": 52.5,
         "atr": 0.89,
         "atr_pct": 1.6,
         "hi52": 58.97,
@@ -890,31 +890,31 @@
       "current": 14.82,
       "changes": {
         "1D": null,
-        "1W": -0.64,
-        "1M": 4.61,
-        "6M": -27.98,
-        "1Y": -9.76
+        "1W": -0.67,
+        "1M": 4.57,
+        "6M": -28.01,
+        "1Y": -9.79
       },
       "tech": {
         "sma20": 14.71,
         "sma50": 15.35,
         "sma200": 18.11,
-        "vs_sma20": 0.8,
-        "vs_sma50": -3.4,
-        "vs_sma200": -18.1,
-        "rsi": 48.2,
-        "macd": -0.16,
+        "vs_sma20": 0.7,
+        "vs_sma50": -3.5,
+        "vs_sma200": -18.2,
+        "rsi": 48.1,
+        "macd": -0.17,
         "macd_signal": -0.25,
         "macd_hist": 0.09,
-        "bb_upper": 15.48,
+        "bb_upper": 15.47,
         "bb_lower": 13.95,
-        "bb_pct_b": 57.5,
+        "bb_pct_b": 57.2,
         "atr": 0.35,
         "atr_pct": 2.36,
         "hi52": 23.59,
         "lo52": 13.78,
         "pct_from_hi": -37.2,
-        "pct_from_lo": 7.6,
+        "pct_from_lo": 7.5,
         "trend": "Downtrend",
         "ma_score": 1
       }
@@ -922,13 +922,13 @@
     {
       "name": "GDX (Gold Miners)",
       "symbol": "GDX",
-      "current": 76.72,
+      "current": 76.74,
       "changes": {
         "1D": null,
-        "1W": 0.36,
-        "1M": 6.51,
-        "6M": -0.16,
-        "1Y": -14.1
+        "1W": 0.38,
+        "1M": 6.53,
+        "6M": -0.14,
+        "1Y": -14.09
       },
       "tech": {
         "sma20": 77.51,
@@ -937,13 +937,13 @@
         "vs_sma20": -1.0,
         "vs_sma50": -3.7,
         "vs_sma200": -10.0,
-        "rsi": 46.9,
+        "rsi": 47.0,
         "macd": -0.93,
         "macd_signal": -0.92,
         "macd_hist": -0.01,
         "bb_upper": 83.44,
         "bb_lower": 71.59,
-        "bb_pct_b": 43.3,
+        "bb_pct_b": 43.5,
         "atr": 2.85,
         "atr_pct": 3.71,
         "hi52": 114.63,
@@ -960,10 +960,10 @@
       "current": 52.1,
       "changes": {
         "1D": null,
-        "1W": -1.72,
-        "1M": -0.08,
+        "1W": -1.71,
+        "1M": -0.07,
         "6M": 6.19,
-        "1Y": -4.35
+        "1Y": -4.34
       },
       "tech": {
         "sma20": 52.9,
@@ -972,13 +972,13 @@
         "vs_sma20": -1.5,
         "vs_sma50": 2.7,
         "vs_sma200": 6.0,
-        "rsi": 48.3,
+        "rsi": 48.4,
         "macd": 0.45,
         "macd_signal": 0.69,
         "macd_hist": -0.23,
-        "bb_upper": 53.57,
+        "bb_upper": 53.56,
         "bb_lower": 52.24,
-        "bb_pct_b": -10.7,
+        "bb_pct_b": -10.5,
         "atr": 0.53,
         "atr_pct": 1.02,
         "hi52": 54.56,
